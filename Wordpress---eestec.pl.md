@@ -1,2 +1,0 @@
-Wtyczki:
-- wielojęzkowe
